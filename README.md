@@ -1,4 +1,4 @@
-<a href="https://michael-cornillon.com/en/"><img src="./banner.gif" alt="Your code works. Do you know why? A small 3D game opens into three layers: the screen, the data and the code." width="100%"></a>
+<a href="https://michael-cornillon.com/"><img src="./banner.gif" alt="Your code works. Do you know why? A small 3D game opens into three layers: the screen, the data and the code." width="100%"></a>
 
 ### I'm Michael. I teach JavaScript, TypeScript and Angular to people who are done guessing.
 
@@ -14,7 +14,7 @@ It sounds just as confident either way. Use it, and stay in charge. That takes s
 
 ## What's coming
 
-**[My online course](https://michael-cornillon.com/en/)**, in English and French. You write real code in the page, and it is checked on the spot. No videos to sit through. **The first step will be free.**
+**[My online course](https://michael-cornillon.com/)**, in English and French. You write real code in the page, and it is checked on the spot. No videos to sit through. **The first step will be free.**
 
 **A book on JavaScript and Angular**, in French (work in progress).
 
@@ -41,4 +41,4 @@ The demo is not open yet. [The birds are already singing, though.](https://happy
 | :---------------------------------------------------------------------------------------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------- |
 | **[Escape Room](https://escape-room.michael-cornillon.com/)**, in JavaScript<br>Grab the keys. Dodge the alarms. Get out.     | **[Moka & Chai](https://moka-and-chai.michael-cornillon.com/)**, in TypeScript<br>Fill the cart. The payment is fake, the types are not. |
 
-### [Website](https://michael-cornillon.com/en/) · [LinkedIn](https://linkedin.com/in/michael-cornillon-developpeur-formateur-java-angular)
+### [Website](https://michael-cornillon.com/) · [LinkedIn](https://linkedin.com/in/michael-cornillon-developpeur-formateur-java-angular)
